@@ -1,0 +1,6 @@
+{
+  "name":"matias-portfolio",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"node src/build.js","test":"node --test src/check.test.js","start":"python3 -m http.server 8047 --bind 127.0.0.1"}
+}

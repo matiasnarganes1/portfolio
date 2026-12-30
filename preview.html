@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vista previa · Matías Narganes</title>
+<style>
+*{box-sizing:border-box}
+body{background:#222826;color:white;margin:0;font:15px system-ui}
+header{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding:16px}
+select,a{font:inherit;color:#fafafa;background:#101412;border:1px solid #616861;border-radius:9px;padding:9px 14px;text-decoration:none}
+a{color:#caff68}
+main{display:flex;justify-content:center;margin:0 auto;overflow:hidden}
+iframe{border:0;flex-shrink:0;transform-origin:top center;background:#0c100f}
+</style>
+</head>
+<body>
+<header>
+<label for="width">Pantalla</label>
+<select id="width">
+<option value="1440">Escritorio · 1440 px</option>
+<option value="1024">Notebook · 1024 px</option>
+<option value="768">Tablet · 768 px</option>
+<option value="390">Celular · 390 px</option>
+<option value="320">Celular · 320 px</option>
+</select>
+<select aria-label="Idioma" id="language"><option value="en">English</option><option value="es">Español</option></select>
+<a href="en/index.html" target="_blank" rel="noopener">Abrir en otra pestaña ↗</a>
+</header>
+<main><iframe title="Portfolio" src="en/index.html"></iframe></main>
+<script>
+const widthSelect=document.querySelector('#width')
+const language=document.querySelector('#language')
+const frame=document.querySelector('iframe')
+function resize(){
+ const width=Number(widthSelect.value)
+ const scale=Math.min(1,(document.documentElement.clientWidth-20)/width)
+ const height=Math.max(320,innerHeight-document.querySelector('header').offsetHeight-10)
+ frame.width=width
+ frame.height=Math.floor(height/scale)
+ frame.style.transform='scale('+scale+')'
+ frame.parentElement.style.height=height+'px'
+}
+language.onchange=()=>{
+ const path=language.value+'/index.html'
+ frame.src=path
+ document.querySelector('a').href=path
+}
+widthSelect.onchange=resize
+window.addEventListener('resize',resize)
+resize()
+</script>
+</body></html>

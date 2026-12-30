@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /R 4 0 R /B 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4041 >>
+stream
+BT /B 26 Tf 0.09 0.14 0.17 rg 46 782 Td (Matías Narganes) Tj ET
+BT /B 14 Tf 0.03 0.36 0.29 rg 46 752 Td (Senior Full Stack Developer   /   .NET + Angular) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 734 Td (Buenos Aires, Argentina \(UTC-3\)   |   matiasnarganes1@gmail.com) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 719 Td (linkedin.com/in/matiasnarganes/   |   github.com/matiasnarganes1) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 698 Td (Five years building and supporting business applications in fintech and consulting. I work) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 683 Td (across Angular interfaces, C# services and relational databases.) Tj ET
+BT /B 12 Tf 0.03 0.36 0.29 rg 46 656 Td (EXPERIENCE) Tj ET
+0.78 0.83 0.82 RG 46 650 m 549 650 l S
+BT /B 11 Tf 0.09 0.14 0.17 rg 46 634 Td (Accenture   |   Full Stack .NET Developer   |   2023 - Present) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 619 Td (I build and maintain enterprise features across Angular, C# APIs and SQL Server. I also) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 604 Td (troubleshoot production issues and walk teammates through changes in English.) Tj ET
+BT /B 11 Tf 0.09 0.14 0.17 rg 46 583 Td (Crossbridge   |   Full Stack .NET Developer   |   2023) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 568 Td (I maintained AngularJS and Angular applications, worked on an Ionic mobile client and) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 553 Td (reviewed requirements directly with the product owner in English.) Tj ET
+BT /B 11 Tf 0.09 0.14 0.17 rg 46 532 Td (IncluIT   |   Junior Full Stack Developer   |   2021 - 2023) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 517 Td (I built features for a fintech application, connecting Angular screens to .NET services and) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 502 Td (SQL Server in an international team.) Tj ET
+BT /B 12 Tf 0.03 0.36 0.29 rg 46 469 Td (SELECTED WORK) Tj ET
+0.78 0.83 0.82 RG 46 463 m 549 463 l S
+BT /B 11 Tf 0.09 0.14 0.17 rg 46 447 Td (Meal benefits platform   /   Angular, ASP.NET Core, PostgreSQL) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 432 Td (Three connected apps let HR teams assign meals, employees check balances and merchants) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 417 Td (record redemptions. I separated allocation rules from redemption records. HR manages) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 402 Td (assignments by period, while the merchant app checks eligibility at the point of service. I) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 387 Td (scoped permissions by organization and role.) Tj ET
+BT /B 11 Tf 0.09 0.14 0.17 rg 46 366 Td (Centro Cultural Borges   /   Angular, .NET 8, MySQL) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 351 Td (A public cultural calendar and a publishing workflow for the team behind exhibitions,) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 336 Td (concerts and workshops. I worked on event recurrence, date ordering and incremental loading) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 321 Td (across the API and Angular site. I also built editing tools for photos, videos and external) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 306 Td (links.) Tj ET
+BT /B 11 Tf 0.09 0.14 0.17 rg 46 285 Td (Domu   /   Angular, C#, Supabase) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 270 Td (Shared expenses for people who manage more than one household. I included the household ID) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 255 Td (in cache keys, checked access on the API and cleared local state on sign-out. Expense) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 240 Td (updates invalidate the relevant summaries.) Tj ET
+BT /B 12 Tf 0.03 0.36 0.29 rg 46 207 Td (SKILLS & EDUCATION) Tj ET
+0.78 0.83 0.82 RG 46 201 m 549 201 l S
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 185 Td (C#, .NET, Entity Framework, Angular, TypeScript, SQL Server, PostgreSQL, MySQL) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 170 Td (Azure DevOps, Git, GitHub Actions, Playwright) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 155 Td (Coderhouse   /   Front End Angular Developer   /   2023) Tj ET
+BT /R 11 Tf 0.09 0.14 0.17 rg 46 140 Td (Spanish \(native\)   |   English \(B2\)) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000249 00000 n 
+0000000346 00000 n 
+0000000448 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4540
+%%EOF
