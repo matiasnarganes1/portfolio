@@ -65,8 +65,8 @@ h3{font-size:clamp(24px,2.2vw,31px);line-height:1.15;letter-spacing:-.04em}
 .tags li{font-size:13px;padding:4px 12px;border:1px solid #414844;border-radius:30px;color:#d5ddd7}
 summary{cursor:pointer;list-style:none;font-weight:550;padding:10px 0;color:var(--lime);width:fit-content}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";margin-left:14px}
-details[open] summary:after{content:"−"}
+summary:after{content:"";display:inline-block;width:14px;height:14px;margin-left:12px;vertical-align:-1px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:transform .28s ease}
+details[open]:not(.closing) summary:after{transform:rotate(45deg)}
 summary span+span,details[open] summary span:first-child{display:none}
 details[open] summary span+span{display:inline}
 details h4{margin:14px 0 3px}
@@ -121,7 +121,7 @@ footer a:last-child{margin-left:auto}
 }
 @media(prefers-reduced-motion:reduce){
  :root{scroll-behavior:auto}
- *{transition:none!important;animation:none!important}
+ *,*::after{transition:none!important;animation:none!important}
 }
 .mail,.skills p{overflow-wrap:anywhere}
 @media(max-width:760px){

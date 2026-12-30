@@ -36,3 +36,35 @@ for(const [file,lang] of [['index.html','en'],['en/index.html','en'],['es/index.
    assert.deepEqual(readFileSync(local(path)),resume(lang))
  })
 }
+
+test('case studies animate in both directions, reverse mid-transition and respect reduced motion', async () => {
+  const {runInNewContext}=await import('node:vm')
+  const motion={matches:false,addEventListener(){}}
+  let click, current, closing=false
+  const summary={addEventListener:(_,handler)=>click=handler,getBoundingClientRect:()=>({height:46})}
+  const panel={
+    open:false,querySelector:()=>summary,
+    classList:{contains:()=>closing,toggle:(_,value)=>closing=value,remove:()=>closing=false},
+    getBoundingClientRect:()=>({height:current?110:panel.open?350:46}),
+    animate:frames=>current={frames,cancel:()=>current=null}
+  }
+  runInNewContext(readFileSync('assets/site.js','utf8'),{
+    location:{hash:''},window:{matchMedia:()=>motion,addEventListener(){}},
+    document:{querySelectorAll:selector=>selector==='details'?[panel]:[]}
+  })
+  const activate=()=>click({preventDefault(){}})
+  activate()
+  assert.equal(current.frames[0].height,'46px')
+  assert.equal(current.frames[1].height,'350px')
+  activate()
+  assert.equal(current.frames[0].height,'110px')
+  assert.equal(current.frames[1].height,'46px')
+  current.onfinish()
+  assert.equal(panel.open,false)
+  activate()
+  current.onfinish()
+  assert.equal(panel.open,true)
+  motion.matches=true
+  click({preventDefault:()=>assert.fail('Expected native toggle')})
+  assert.equal(current,null)
+})
