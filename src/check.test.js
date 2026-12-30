@@ -7,7 +7,7 @@ import {resume} from './resume.js'
 
 for(const [file,lang] of [['index.html','en'],['en/index.html','en'],['es/index.html','es']]) {
  const html=readFileSync(file,'utf8')
- const local=url=>resolve(dirname(file),url)
+ const local=url=>resolve(dirname(file),url.split('?')[0])
  test(file+' local files and fragments',()=>{
    const ids=[...html.matchAll(/ id="([^"]+)"/g)].map(m=>m[1])
    assert.equal(ids.length,new Set(ids).size)

@@ -1,6 +1,8 @@
-import {writeFileSync as write} from 'node:fs'
+import {writeFileSync as write, readFileSync} from 'node:fs'
 import {name, email, github, linkedin, site, borges, content} from './data.js'
 import {resume} from './resume.js'
+import {createHash} from 'node:crypto'
+const version = path => createHash('sha256').update(readFileSync(path)).digest('hex').slice(0,10)
 const arrow='<span aria-hidden="true">↗</span>'
 const download='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>'
 function render(lang, root=false) {
@@ -43,9 +45,9 @@ ${['en','es','x-default'].map(l=>`<link rel="alternate" hreflang="${l}" href="${
 <meta property="og:image" content="${site}assets/social.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${base}assets/mark.svg">
-<link rel="stylesheet" href="${base}assets/site.css">
+<link rel="stylesheet" href="${base}assets/site.css?v=${version('assets/site.css')}">
 <script type="application/ld+json">${JSON.stringify(person)}</script>
-<script defer src="${base}assets/site.js"></script>
+<script defer src="${base}assets/site.js?v=${version('assets/site.js')}"></script>
 </head>
 <body id="home">
 <a class="skip" href="#main">${t('Skip to content','Saltar al contenido')}</a>
